@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/KranthiNaidu-cloud/Calculator.git/static/css/main.c81ac45d.css",
+    "main.js": "/KranthiNaidu-cloud/Calculator.git/static/js/main.9765bb88.js",
+    "index.html": "/KranthiNaidu-cloud/Calculator.git/index.html",
+    "main.c81ac45d.css.map": "/KranthiNaidu-cloud/Calculator.git/static/css/main.c81ac45d.css.map",
+    "main.9765bb88.js.map": "/KranthiNaidu-cloud/Calculator.git/static/js/main.9765bb88.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c81ac45d.css",
+    "static/js/main.9765bb88.js"
+  ]
+}
